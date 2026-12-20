@@ -4,8 +4,8 @@ An end-to-end retail analysis of 99,457 shopping transactions across 10 Istanbul
 
 **Headline finding:** the ALIWA project brief defines `total_amount` as `quantity x price`. That formula overstates revenue about 3.7 times (251.5M lira instead of 68.6M lira), because `price` already holds the line total. This project reports revenue from `price` and shows both versions.
 
-![Overview page](dashboard/overview.png)
-![Deep Dive page](dashboard/deep_dive.png)
+![Overview page](dashboard/Overview.png)
+![Deep Dive page](dashboard/Deepdive.png)
 
 ## The business problem
 
@@ -67,7 +67,7 @@ Spend per visit is almost the same across malls, genders and most age groups, so
 ```
 customer_shopping_data_cleaned.xlsx   cleaned dataset (without total_amount)
 sql/            CapstoneDB.sql (schema, constraints, cleaning, 8 business questions)
-docs/           SQL business questions and findings (PDF)
+docs/           Data_Cleaning_Documentation.md and the SQL business questions with findings
 dashboard/      MallPulse.pbix and dashboard screenshots
 data/           Turkey_Public_Holidays_2021_2023.xlsx
 presentation/   MallPulse_Presentation.pdf
