@@ -30,7 +30,7 @@ The decisions behind these questions are where to focus promotions and staffing,
 1. **Cleaning (SQL Server):** converted `invoice_date` to a date type, trimmed text, standardised column names, removed duplicates, and checked for missing, zero or negative values (none found).
 2. **Database design:** two tables, `customers` and `orders`, linked by `customer_id`. Primary keys on both, a foreign key from `orders` to `customers`, and CHECK constraints on age, quantity, price and total_amount.
 3. **Revenue check:** within each category, `price / quantity` is a fixed value, so `price` is already the line total. Multiplying by `quantity` again counts it twice.
-4. **SQL analysis:** eight business questions answered in T-SQL (see `sql/`).
+4. **SQL analysis:** eight business questions answered in T-SQL (see `sql/CapstoneDB.sql`).
 5. **Holiday table:** 34 Turkish public holidays from 2021 to 1 Jan 2023, built from Law 2429 (fixed dates), the Diyanet calendar (religious dates) and Calendarific as a second check. Tagged as full day or half day (from 13:00).
 6. **Dashboard (Power BI):** two pages, an Overview and a Deep Dive, with slicers for year, mall, category and payment method.
 
