@@ -1,8 +1,8 @@
 # MallPulse Istanbul Shopping Intelligence Report
 
-An end-to-end retail analysis of 99,457 shopping transactions across 10 Istanbul malls, built with SQL Server and Power BI.
+An end-to-end retail analysis of 99,457 shopping transactions across 10 Istanbul malls, built with SQL Server and Power BI. This is my individual capstone project for the ALIWA Data Analysis Training. The programme's project brief set the business questions and the revenue definition used below.
 
-**Headline finding:** the brief defines `total_amount` as `quantity x price`. That formula overstates revenue about 3.7 times (251.5M lira instead of 68.6M lira), because `price` already holds the line total. This project reports revenue from `price` and shows both versions.
+**Headline finding:** the ALIWA project brief defines `total_amount` as `quantity x price`. That formula overstates revenue about 3.7 times (251.5M lira instead of 68.6M lira), because `price` already holds the line total. This project reports revenue from `price` and shows both versions.
 
 ![Overview page](dashboard/overview.png)
 ![Deep Dive page](dashboard/deep_dive.png)
